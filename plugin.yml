@@ -1,0 +1,28 @@
+name: Kity
+version: 1.0.0
+main: pl.kity.KityPlugin
+api-version: '1.21'
+description: Kity z menu GUI i integracja z LuckPerms
+softdepend: [LuckPerms]
+commands:
+  kit:
+    description: Otwiera menu kitow lub odbiera kit
+    usage: /kit [nazwa]
+    aliases: [kity, kits]
+  akit:
+    description: Administracja kitami
+    usage: /akit help
+    aliases: [akity]
+permissions:
+  kity.use:
+    description: Uzywanie /kit
+    default: true
+  kity.admin:
+    description: Administracja kitami (/akit)
+    default: op
+  kity.bypass.cooldown:
+    description: Brak czasu odnowienia kitow
+    default: false
+  kity.kit.*:
+    description: Dostep do wszystkich kitow
+    default: op

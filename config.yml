@@ -1,0 +1,44 @@
+# Kity - konfiguracja
+# Uprawnienia (LuckPerms):
+#   kity.kit.<nazwa>              - dostep do kitu
+#   kity.cooldown.<nazwa>.<sek>   - krotszy cooldown dla danej rangi (np. kity.cooldown.start.1800)
+#   kity.bypass.cooldown          - brak cooldownu
+#   kity.admin                    - /akit
+
+prefix: "&8[&bKity&8] &7"
+auto-equip-armor: true     # pancerz z kitu zaklada sie sam, jesli slot jest pusty
+close-on-claim: false      # zamykaj menu po odebraniu kitu
+
+gui:
+  title: "&8Kity"
+  rows: 3                  # 1-6
+  filler: GRAY_STAINED_GLASS_PANE
+  preview-title: "&8Podglad: "
+  back-button: "&cPowrot"
+  lore:
+    ready:
+      - ""
+      - "&7Czas odnowienia: &f{cooldown}"
+      - ""
+      - "&aLPM &7- odbierz kit"
+      - "&ePPM &7- podglad zawartosci"
+    cooldown:
+      - ""
+      - "&7Czas odnowienia: &f{cooldown}"
+      - "&cDostepny za: &f{remaining}"
+      - ""
+      - "&ePPM &7- podglad zawartosci"
+    locked:
+      - ""
+      - "&cNie masz dostepu do tego kitu."
+      - "&7Kup range, aby go odblokowac."
+      - ""
+      - "&ePPM &7- podglad zawartosci"
+
+messages:
+  no-permission: "&cNie masz uprawnien."
+  unknown-kit: "&cNie ma takiego kitu."
+  kit-no-access: "&cNie masz dostepu do kitu {kit}&c."
+  kit-cooldown: "&cKit {kit} &cbedzie dostepny za &f{time}&c."
+  kit-claimed: "&aOdebrano kit {kit}&a!"
+  inventory-full: "&eEkwipunek byl pelny - czesc przedmiotow wypadla pod Twoje nogi."
